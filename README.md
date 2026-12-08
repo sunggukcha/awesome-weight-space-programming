@@ -23,6 +23,7 @@ A curated list of papers on **weight-space programming** and **weight-space lear
 
 Works on LLM weight-space programming, auditing weight readers, and compiling programs into weights.
 
+- **[Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093)** — *Preprint 2026* · [Code](https://github.com/HeartyHaven/Bench-DoReMi)
 - **[Function-Preserving Audits of Visual Weight Readers](https://arxiv.org/abs/2611.05798v2)** — *Preprint 2026*
 - **[WeightLoop: Weight-Space Programming with Experimental Feedback](https://arxiv.org/abs/2611.07319)** — *Preprint 2026*
 - **[Weight-space programming for auditing clinical decision networks](https://arxiv.org/abs/2611.05341)** — *Preprint 2026*
